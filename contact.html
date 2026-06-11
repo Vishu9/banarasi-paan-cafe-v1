@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Banarasi Paan Cafe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🍃</span>
+        <span class="logo-text">Banarasi <em>Paan</em> Cafe</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="franchise.html">Franchise</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <h1>Get In Touch</h1>
+    <p>We'd love to hear from you</p>
+  </section>
+
+  <section class="section container">
+    <div class="contact-grid">
+
+      <!-- INFO -->
+      <div class="contact-info">
+        <h2 class="section-title left">Visit Us</h2>
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Head Office</h4>
+            <p>123, Vishwanath Gali,<br>Varanasi, Uttar Pradesh 221001</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+91 98765 43210<br>+91 91234 56789</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <p>[email protected]<br>[email protected]</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h4>Hours</h4>
+            <p>Mon – Sun: 11:00 AM – 11:00 PM</p>
+          </div>
+        </div>
+        <div class="socials">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <form class="form-card"
+            action="https://formsubmit.co/[email protected]"
+            method="POST">
+        <h2 class="section-title left">Send a Query</h2>
+
+        <input type="hidden" name="_subject" value="📩 New Query — Banarasi Paan Cafe" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="true" />
+        <input type="hidden" name="_next" value="https://yourdomain.com/thanks.html" />
+        <input type="text" name="_honey" style="display:none" />
+
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" name="Name" required />
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" name="Email" required />
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" name="Phone" />
+        </div>
+        <div class="form-group">
+          <label>Subject *</label>
+          <select name="Subject" required>
+            <option value="">-- Select --</option>
+            <option>General Query</option>
+            <option>Menu / Order</option>
+            <option>Bulk Order / Catering</option>
+            <option>Feedback</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message *</label>
+          <textarea name="Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-logo">🍃 Banarasi Paan Cafe</h3>
+        <p>Bringing the authentic taste of Varanasi to every corner of India.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="franchise.html">Franchise</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fas fa-envelope"></i> [email protected]</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Banarasi Paan Cafe. All rights reserved.</p></div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
